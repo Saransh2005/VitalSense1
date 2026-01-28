@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="30dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VitalSense Hub"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="50dp"/>
+
+    <Button
+        android:id="@+id/btnGoToHeart"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="❤️ Heart Risk Predictor"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnGoToBMI"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="⚖️ BMI Calculator"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnGoToTips"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="💡 Health Tips"
+        android:textSize="18sp"/>
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="  Logout"
+        android:textSize="18sp"
+        android:textColor="#D32F2F"
+        android:textStyle="bold"
+        android:background="@drawable/btn_rounded"
+        android:backgroundTint="#FFEBEE"
+        android:layout_marginTop="30dp"
+        android:elevation="0dp"/>
+
+
+</LinearLayout>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "256313961207",
+    "project_id": "vitalsense-3fb05",
+    "storage_bucket": "vitalsense-3fb05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256313961207:android:a0875a9ad5c508250081f2",
+        "android_client_info": {
+          "package_name": "com.example.vitalsense"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "256313961207-fiu5iiknnp4ip5qmat5q49lbkiqdnqca.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vitalsense",
+            "certificate_hash": "aadc2eb93916c38e99cb8b16fbb398afc55ebc74"
+          }
+        },
+        {
+          "client_id": "256313961207-9g4v3vrpbgepsifril2gammov7ohgbav.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5TeVYjlbk1phl4gp2-0Hb2PLI4d6XHe8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "256313961207-9g4v3vrpbgepsifril2gammov7ohgbav.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
